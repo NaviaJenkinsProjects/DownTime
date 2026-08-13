@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="45.923" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Downtime Login Validation - Navia Mobile App" name="Successful login with valid credentials during downtime" time="45.523">
+<system-out><![CDATA[
+When User Enter Client Code "63748379"......................................passed
+And User Enter valid DOB "17/05/2001".......................................passed
+And User Click Agree CheckBoxs..............................................passed
+And User Enter valid OTP....................................................passed
+Then User should see Home Dashboard.........................................passed
+And User should see Downtime message on Dashboard...........................passed
+]]></system-out>
+</testcase>
+</testsuite>
